@@ -188,8 +188,6 @@ I requisiti di dominio sono le regole specifiche che riguardano il funzionamento
 
 ## 5. Analisi SWOT
 
-L'analisi SWOT permette di individuare i punti di forza e di debolezza del progetto, insieme alle opportunità e alle possibili minacce.
-
 | Punti di forza                                          | Punti di debolezza                                                  |
 | ------------------------------------------------------- | ------------------------------------------------------------------- |
 | Ricerca di case e coinquilini nella stessa piattaforma. | All'inizio potrebbe esserci un numero limitato di utenti e annunci. |
